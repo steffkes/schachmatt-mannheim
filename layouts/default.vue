@@ -23,6 +23,12 @@
       position: relative;
     "
   >
+    <div class="container is-max-desktop has-text-right has-text-left-mobile">
+      <a href="/"
+        ><img src="/schachmatt-mannheim.svg" style="width: 150px"
+      /></a>
+    </div>
+
     <p
       style="position: absolute; right: 5px; bottom: -20px"
       class="has-text-grey-lighter is-size-7 has-text-right"

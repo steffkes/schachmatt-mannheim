@@ -99,12 +99,6 @@ useHead({
       type: "application/ld+json",
       children: JSON.stringify(event),
     },
-    {
-      src: "/pl/script.js",
-      "data-api": "/pl/event",
-      "data-domain": "schachmatt-ulm.de",
-      defer: true,
-    },
   ],
   link: [
     {

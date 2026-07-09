@@ -1,6 +1,7 @@
 export const event = {
   "@context": "https://schema.org",
   "@type": "SportsEvent",
+  url: "http://www.schachmatt-mannheim.de",
   name: "Schachmatt Mannheim",
   description: "Feuerwehr-Treppenlauf im K.O.-System",
   eventStatus: "https://schema.org/EventScheduled",

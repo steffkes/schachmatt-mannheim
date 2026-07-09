@@ -12,6 +12,7 @@
     "test": "jest"
   },
   "dependencies": {
+    "@nuxtjs/plausible": "^3.0.2",
     "bulma": "^1.0.3",
     "nuxt": "^3.21.0",
     "vue": "^3.4.21",

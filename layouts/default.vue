@@ -16,20 +16,12 @@
   <section
     class="section"
     style="
-      min-height: 50vh;
-      background-image: url(/images/P10003192670.jpg);
+      min-height: 75vh;
+      background-image: url(/images/hero.jpg);
       background-size: cover;
-      background-position: 50% 50%;
+      background-position: 0% 50%;
     "
-  >
-    <div class="container is-max-desktop">
-      <div class="columns">
-        <div class="column is-two-fifths">
-          <a href="/"><img src="/schachmatt-ulm.svg" /></a>
-        </div>
-      </div>
-    </div>
-  </section>
+  ></section>
 
   <a
     class="is-hidden-desktop"
@@ -37,59 +29,6 @@
     style="position: fixed; right: 0px; bottom: 0px"
     ><img src="/qr-code.svg" style="opacity: 0.1; height: 20px; margin: 10px"
   /></a>
-
-  <div class="container is-max-desktop">
-    <nav class="navbar" role="navigation" aria-label="main navigation">
-      <div class="navbar-brand">
-        <a
-          role="button"
-          class="navbar-burger"
-          :class="{ 'is-active': activeNavbar }"
-          aria-label="menu"
-          aria-expanded="false"
-          @click="toggleNavbar"
-        >
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-        </a>
-      </div>
-
-      <div class="navbar-menu" :class="{ 'is-active': activeNavbar }">
-        <div class="navbar-start">
-          <a href="/" class="navbar-item"> Startseite </a>
-
-          <div class="navbar-item has-dropdown is-hoverable">
-            <a class="navbar-link"> Wettkampf </a>
-
-            <div class="navbar-dropdown">
-              <a href="/wettkampf/konzept" class="navbar-item"> Konzept </a>
-              <a href="/wettkampf/zeitplan" class="navbar-item"> Zeitplan </a>
-              <a href="/wettkampf/regeln" class="navbar-item"> Regeln </a>
-              <a href="/wettkampf/impressionen" class="navbar-item">
-                Impressionen
-              </a>
-            </div>
-          </div>
-
-          <div class="navbar-item has-dropdown is-hoverable">
-            <a class="navbar-link"> Teilnehmer </a>
-
-            <div class="navbar-dropdown">
-              <a href="/anmeldung" class="navbar-item"> Anmeldung </a>
-              <a href="/teilnehmer/unterkunft" class="navbar-item">
-                Unterkunft
-              </a>
-              <a href="/teilnehmer/ausflugsziele" class="navbar-item">
-                Ausflugsziele
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </nav>
-  </div>
 
   <slot />
 
@@ -101,26 +40,7 @@
     </div>
   </section>
 
-  <footer class="footer pb-6">
-    <PartnerGrid />
-  </footer>
-
-  <div
-    class="fixed"
-    style="
-      min-height: 75vh;
-      background-image: url(/images/P10003192583.jpg);
-      background-size: cover;
-      background-position: 75% 50%;
-    "
-  ></div>
-
-  <CompetitionsFooter :event="event">
-    Copyright/Urheberrecht aller Bilder:
-    <a href="https://www.kappelmeier-fotografie.de" style="color: inherit"
-      >Kappelmeier Fotografie</a
-    >
-  </CompetitionsFooter>
+  <CompetitionsFooter :event="event"></CompetitionsFooter>
 </template>
 
 <style>

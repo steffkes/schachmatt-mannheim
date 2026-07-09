@@ -13,7 +13,7 @@ useSeoMeta({
         <p>Angaben gemäß § 5 DDG</p>
 
         <p>
-          Schachmatt Ulm<br />
+          Schachmatt Mannheim<br />
           c/o Stefan Matheis<br />
           Alpenstraße 19<br />
           87435 Kempten
@@ -22,7 +22,7 @@ useSeoMeta({
         <h4>Kontakt</h4>
         <p>
           Telefon: +49 160 970 48 114<br />
-          E-Mail: stefan.matheis@schachmatt-ulm.de
+          E-Mail: stefan.matheis@schachmatt-mannheim.de
         </p>
 
         <h4>Umsatzsteuer-ID</h4>

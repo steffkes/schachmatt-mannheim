@@ -10,7 +10,7 @@
         </div>
         <div class="level-item has-text-centered">
           <div>
-            <p class="title">18</p>
+            <p class="title">27</p>
             <p class="footing">Stockwerke</p>
           </div>
         </div>
@@ -30,25 +30,13 @@
     </div>
   </section>
 
-  <ImageSection url="/images/517_DSC02999.jpg" :position="{ x: 65 }">
-    Claudio war eindeutig froh, als er oben angekommen ist ;)
-  </ImageSection>
-
   <section class="section">
     <div class="container is-max-desktop">
-      <div class="content">
-        <ImpressionenComponent />
-      </div>
-    </div>
-  </section>
-
-  <ImageSection url="/images/403_DSC09531.jpg" :position="{ x: 60 }">
-    Auch wenn es "nur" 18 Stockwerke sind … gilt Zähne zeigen
-  </ImageSection>
-
-  <section class="section">
-    <div class="container is-max-desktop">
-      <p class="mb-3">Was unsere Teilnehmer über Schachmatt Ulm sagen:</p>
+      <p class="mb-3">
+        Was unsere Teilnehmer über
+        <a href="//www.schachmatt-ulm.de">Schachmatt Ulm</a> (gleiches Konzept,
+        andere Location) sagen:
+      </p>
 
       <QuoteElement name="Lukas" department="Feuerwehr Ulm">
         <p>Es tut schon weh, aber ist irgendwie geil.</p>
@@ -62,14 +50,6 @@
           Man ist erst total motiviert und rennt richtig los und nimmt zwei
           Treppenstufen auf einmal. Und dann, beim zweiten Stockwerk, kommt die
           Wahrheit ans Licht und man merkt: Wir schaffen nur eine Treppe.
-        </p>
-      </QuoteElement>
-
-      <QuoteElement name="Claudio" department="Bundeswehrfeuerwehr">
-        <p>
-          Also leider erzähl ich’s tatsächlich Jedem so! Dass wir gegen Steve
-          quasi alles reingedonnert haben und uns dann nur noch von Runde zu
-          Runde mit den restlichen Energiereserven langgehächelt haben .. ja
         </p>
       </QuoteElement>
 

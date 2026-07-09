@@ -19,9 +19,18 @@
       min-height: 75vh;
       background-image: url(/images/hero.jpg);
       background-size: cover;
-      background-position: 0% 50%;
+      background-position: 30% 70%;
+      position: relative;
     "
-  ></section>
+  >
+    <p
+      style="position: absolute; right: 5px; bottom: -20px"
+      class="has-text-grey-lighter is-size-7 has-text-right"
+    >
+      Danke an <a href="//gloram.com" style="color: inherit">Gloram</a> für das
+      Bild!
+    </p>
+  </section>
 
   <a
     class="is-hidden-desktop"

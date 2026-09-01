@@ -49,6 +49,8 @@
 
   <slot />
 
+  <PartnerGrid />
+
   <section class="section py-0">
     <div class="container is-max-desktop">
       <p class="has-text-right">

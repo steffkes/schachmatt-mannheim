@@ -1,35 +1,19 @@
 <template>
+  <section class="section has-background-light">
+    <div class="container is-max-desktop">
+      <p class="title">Wir sagen Danke!</p>
+      <p class="subtitle">
+        Für die Unterstützung durch unsere Partner & Sponsoren
+      </p>
+    </div>
+  </section>
+
   <section class="section">
     <div class="container is-max-desktop">
       <div class="columns is-multiline is-vcentered as-grid">
         <div class="column is-4 has-text-centered">
-          <a href="https://www.denzel-fireequipment.de">
-            <img src="/partner/denzel.svg" />
-          </a>
-        </div>
-        <div class="column is-4 has-text-centered">
-          <a href="https://www.proaurum.de/unternehmen/standorte/ulm/">
-            <img src="/partner/pro-aurum.svg" class="reduced" />
-          </a>
-        </div>
-        <div class="column is-4 has-text-centered">
-          <a href="https://www.maritim.de/de/hotels/deutschland/hotel-ulm">
-            <img src="/partner/maritim.svg" class="reduced"
-          /></a>
-        </div>
-        <div class="column is-4 has-text-centered">
-          <a href="https://dietenbronner.de/">
-            <img src="/partner/dietenbronner.svg" />
-          </a>
-        </div>
-        <div class="column is-4 has-text-centered">
-          <a href="https://www.fruchthof.de">
-            <img src="/partner/fruchthof-nagel.png" />
-          </a>
-        </div>
-        <div class="column is-4 has-text-centered">
-          <a href="https://restaurants.subway.com/de/deutschland/by/neu-ulm">
-            <img src="/partner/subway.svg" />
+          <a href="//gloram.com">
+            <img src="/images/partner/gloram.svg" />
           </a>
         </div>
       </div>

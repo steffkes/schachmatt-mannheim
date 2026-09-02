@@ -22,7 +22,7 @@
 </template>
 
 <style>
-.as-grid img {
+.as-grid img.unused {
   filter: grayscale(1);
   mix-blend-mode: multiply;
 }
